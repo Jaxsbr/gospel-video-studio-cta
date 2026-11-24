@@ -1,0 +1,59 @@
+@font-face{font-family:Film Serif;src:url("NotoSerifDisplay-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:Film Sans;src:url("NotoSans-Regular.ttf") format("truetype");font-display:swap}
+:root{color-scheme:dark;--ink:#10151d;--cream:#f7eddc;--muted:#d1d2d2;--gold:#efbd7e;--rule:#343a40}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.62 "Film Sans",sans-serif}
+h1,h2,p{margin:0}
+h1,h2{font-family:"Film Serif",Georgia,serif;font-weight:400}
+.opening{position:relative;isolation:isolate;background:#0a111a;border-bottom:1px solid #796343;overflow:hidden}
+.opening-art{width:100%;height:240px;object-fit:cover;object-position:56% 50%;display:block}
+.opening::before{content:"";position:absolute;z-index:0;inset:160px 0 auto;height:81px;background:linear-gradient(transparent,#0a111a)}
+.opening-inner{position:relative;margin:-12px auto 0;padding:0 22px 30px}
+.film-name{display:flex;align-items:center;gap:10px;color:var(--gold);font:600 11px/1.5 "Film Sans",sans-serif;text-transform:uppercase;letter-spacing:.18em}
+.film-name svg{width:31px;height:23px}
+h1{font-size:clamp(58px,13vw,85px);line-height:1.12;letter-spacing:-.045em;margin:12px 0 14px}
+.opening p{color:#e8e4de;max-width:36ch}
+.sequence,.people,footer{width:min(100% - 44px,1016px);margin-inline:auto}
+.step{display:grid;grid-template-columns:minmax(0,1fr) 86px;align-items:center;gap:15px 10px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.copy{display:contents}
+.heading{display:flex;align-items:center;gap:12px}
+h2{font-size:30px;line-height:1.16;letter-spacing:-.035em}
+.number{display:grid;place-items:center;flex-shrink:0;width:27px;height:29px;border:1px solid #726148;border-radius:3px;background:#282621;font:17px/1 "Film Serif",serif;color:var(--gold)}
+.still{grid-column:2;grid-row:1;width:100%;height:60px;display:block;object-fit:cover;border-radius:4px}
+.prayer{object-position:43% center}
+.walking{object-position:28% center}
+.step p,.step a{grid-column:1/-1}
+p{color:var(--muted)}
+a{display:inline-flex;justify-content:space-between;align-items:center;gap:22px;padding:11px 19px;min-height:48px;width:fit-content;background:#edd0a3;border:1px solid #f4d8ac;border-radius:4px;color:#212121;text-decoration:none;font-size:16px;font-weight:600}
+a::after{content:"";display:inline-block;width:13px;height:13px;background:linear-gradient(currentColor,currentColor) 0 50%/12px 1.5px no-repeat;clip-path:polygon(0 43%,76% 43%,42% 10%,50% 2%,100% 50%,50% 98%,42% 90%,76% 57%,0 57%);background-color:currentColor}
+a:hover{background:#ffe1b5}
+a:focus-visible{outline:3px solid white;outline-offset:5px}
+.people{margin-block:26px 36px;position:relative;isolation:isolate;overflow:hidden;border:1px solid #3b4249;border-radius:5px;background:#151e29}
+.people img{position:absolute;inset:0 0 auto auto;width:100%;height:130px;object-fit:cover;object-position:50% 50%;z-index:-2}
+.people::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 58px,#151e29 131px)}
+.closing-copy{padding:108px 21px 26px}
+.people h2{margin-bottom:13px}
+footer{padding:0 0 28px;font-size:15px}
+footer:empty{display:none}
+@media(min-width:700px){
+ .opening-art{position:absolute;inset:0 0 0 auto;width:72%;height:100%;object-position:50% 58%;z-index:-2}
+ .opening::before{inset:0;height:auto;z-index:-1;background:linear-gradient(90deg,#0a111a 15%,#0a111a 27%,rgba(10,17,26,.93) 34%,rgba(10,17,26,.45) 47%,transparent 60%)}
+ .opening-inner{width:min(100% - 80px,1016px);padding:72px 0 65px;margin:0 auto}
+ .opening p{width:39%;max-width:370px;font-size:18px}
+ h1{margin:26px 0 14px;font-size:clamp(65px,6.8vw,93px)}
+ .film-name{font-size:12px;gap:13px}
+ .sequence,.people,footer{width:min(100% - 80px,1016px)}
+ .sequence{padding-top:6px}
+ .step{grid-template-columns:minmax(190px,.51fr) minmax(0,1fr);column-gap:clamp(26px,4vw,58px);padding:34px 0}
+ .copy{grid-area:1/2;display:block}
+ .heading{gap:14px;margin-bottom:13px}
+ h2{font-size:38px}
+ .number{width:31px;height:33px;font-size:20px}
+ .still{grid-area:1/1;aspect-ratio:1.82;height:auto;align-self:center;border-radius:4px}
+ .step a{margin-top:18px}
+ .people{margin-block:32px 44px}
+ .closing-copy{width:73%;padding:34px 38px}
+ .people img{height:100%;width:33%;object-position:center}
+ .people::before{background:linear-gradient(90deg,#151e29 63%,transparent 82%)}
+}
+@media(min-width:1560px){.opening-art{width:calc(50% + 265px)}}
