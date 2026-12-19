@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" width="220" height="120">
+  <defs>
+    <radialGradient id="enamel" cx="45%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#7d9bc0"/>
+      <stop offset="0.6" stop-color="#58779e"/>
+      <stop offset="1" stop-color="#3b5578"/>
+    </radialGradient>
+    <linearGradient id="toast" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0bf6a"/>
+      <stop offset="1" stop-color="#c98838"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <!-- shadow on the table -->
+  <ellipse cx="114" cy="72" rx="98" ry="38" fill="#1e1209" opacity="0.45" filter="url(#soft)"/>
+  <!-- saucer -->
+  <ellipse cx="110" cy="62" rx="98" ry="40" fill="url(#enamel)"/>
+  <ellipse cx="110" cy="62" rx="98" ry="40" fill="none" stroke="#2b3c55" stroke-width="3"/>
+  <ellipse cx="110" cy="64" rx="66" ry="25" fill="#4d6a90" opacity="0.7"/>
+  <ellipse cx="110" cy="62" rx="94" ry="37" fill="none" stroke="#a9bfd8" stroke-width="1.2" opacity="0.5"/>
+  <!-- chips in the enamel rim -->
+  <path d="M30 46 C34 42 40 41 42 44 C38 47 33 48 30 46 Z" fill="#1f2a38"/>
+  <path d="M168 94 C173 93 178 95 177 98 C172 99 169 97 168 94 Z" fill="#1f2a38"/>
+  <path d="M196 58 C198 55 201 56 201 60 C199 62 197 61 196 58 Z" fill="#1f2a38"/>
+  <!-- one slice, cut corner to corner, the halves nudged apart; seen at the table's angle -->
+  <g transform="translate(110 63) scale(1 0.46) rotate(14)" stroke-linejoin="round">
+    <path d="M-46 -46 L36 -46 L-46 36 Z" fill="#8a5221" stroke="#6e3f17" stroke-width="5"/>
+    <path d="M46 -36 L46 46 L-36 46 Z" fill="#8a5221" stroke="#6e3f17" stroke-width="5"/>
+  </g>
+  <g transform="translate(110 58) scale(1 0.46) rotate(14)" stroke-linejoin="round">
+    <path d="M-46 -46 L36 -46 L-46 36 Z" fill="url(#toast)" stroke="#a5652a" stroke-width="7"/>
+    <path d="M-38 -38 L22 -38 L-38 22 Z" fill="#f4d08a" opacity="0.6"/>
+    <path d="M46 -36 L46 46 L-36 46 Z" fill="url(#toast)" stroke="#a5652a" stroke-width="7"/>
+    <path d="M38 -22 L38 38 L-22 38 Z" fill="#f4d08a" opacity="0.6"/>
+    <g fill="#c98a3c" opacity="0.7">
+      <circle cx="-30" cy="-28" r="2.4"/><circle cx="-18" cy="-34" r="1.8"/><circle cx="-34" cy="-10" r="2"/>
+      <circle cx="-14" cy="-20" r="1.6"/><circle cx="30" cy="28" r="2.4"/><circle cx="18" cy="34" r="1.8"/>
+      <circle cx="34" cy="10" r="2"/><circle cx="14" cy="22" r="1.6"/>
+    </g>
+  </g>
+</svg>
